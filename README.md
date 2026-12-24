@@ -1,5 +1,5 @@
-# plugindoctor
-plugin doctor copy for analyzing my plugins.
+# plugin_bench
+plugin doctor like program for analyzing my plugins.
 
 **Plugin Bench** is a Mac app that loads one VST3 or Audio Unit effect, opens its own window, and measures what it does to audio. Original design and code, built with [JUCE](https://juce.com) 8.0.15.
 
